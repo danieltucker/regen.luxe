@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luxe — Coming Soon · Choose a Direction</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/png" href="assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --cream: #f2ece7;
+    --cream-light: #f4efe8;
+    --ink: #2b221c;
+    --ink-soft: #5c534b;
+    --ink-muted: #6a6058;
+    --bronze: #9a8168;
+    --bronze-light: #a58a72;
+    --gold: #b2946a;
+    --gold-bright: #c6a878;
+    --line: #e4dacd;
+    --serif: 'Cormorant Garamond', serif;
+    --sans: 'Jost', sans-serif;
+  }
+
+  body {
+    background: var(--cream);
+    font-family: var(--sans);
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration: none; }
+  img { max-width: 100%; }
+
+  .page {
+    min-height: 100vh;
+    padding: 80px 48px 96px;
+  }
+
+  .wrap { max-width: 1360px; margin: 0 auto; }
+
+  /* ---------- HEADER ---------- */
+  .intro {
+    text-align: center;
+    margin-bottom: 76px;
+  }
+
+  .intro-logo {
+    display: block;
+    width: 230px;
+    margin: 0 auto 34px;
+  }
+
+  .intro-eyebrow {
+    font-weight: 300;
+    font-size: 13px;
+    letter-spacing: 0.5em;
+    text-indent: 0.5em;
+    color: var(--bronze-light);
+    margin-bottom: 24px;
+  }
+
+  .intro h1 {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 62px;
+    line-height: 1.05;
+    margin-bottom: 22px;
+  }
+
+  .intro > p {
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 1.8;
+    color: var(--ink-muted);
+    max-width: 640px;
+    margin: 0 auto;
+  }
+
+  /* ---------- CARDS ---------- */
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 36px;
+    align-items: start;
+  }
+
+  .card {
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 20px 50px rgba(90, 70, 55, 0.10);
+    position: relative;
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+
+  .card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 28px 60px rgba(90, 70, 55, 0.16);
+  }
+
+  .card.suggested {
+    border-color: #d8c9b4;
+    box-shadow: 0 26px 60px rgba(90, 70, 55, 0.16);
+  }
+
+  .card-flag {
+    position: absolute;
+    top: 16px;
+    right: 16px;
+    z-index: 5;
+    font-weight: 400;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    color: var(--ink);
+    background: #e8d6ba;
+    padding: 6px 12px;
+    border-radius: 2px;
+  }
+
+  .card-thumb {
+    display: block;
+    aspect-ratio: 16 / 10;
+    background-position: center top;
+    background-size: cover;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .card-body {
+    padding: 36px 34px 34px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+  }
+
+  .card-tag {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+
+  .card-tag .badge {
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    padding: 5px 11px;
+    border-radius: 2px;
+  }
+
+  .badge-1a { color: var(--cream-light); background: var(--ink); }
+  .badge-1b { color: #1c1712; background: var(--gold-bright); }
+  .badge-1c { color: #f7f2ea; background: var(--bronze); }
+
+  .card-tag .mood {
+    font-weight: 300;
+    font-size: 12px;
+    letter-spacing: 0.22em;
+    color: var(--bronze-light);
+  }
+
+  .card h2 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 1.1;
+    margin-bottom: 12px;
+  }
+
+  .card-blurb {
+    font-weight: 300;
+    font-size: 15px;
+    line-height: 1.7;
+    color: #7a7066;
+    margin-bottom: 28px;
+  }
+
+  .list-label {
+    font-weight: 500;
+    font-size: 11px;
+    letter-spacing: 0.24em;
+    margin-bottom: 14px;
+  }
+
+  .list-label.pro { color: var(--bronze); }
+  .list-label.con { color: #b3a89b; }
+
+  .card ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .card ul.pros { margin-bottom: 26px; }
+  .card ul.cons { margin-bottom: 32px; }
+
+  .card li {
+    display: flex;
+    gap: 11px;
+    font-weight: 300;
+    font-size: 14.5px;
+    line-height: 1.5;
+  }
+
+  .card li::before {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .pros li { color: var(--ink-soft); }
+  .pros li::before { content: "+"; color: var(--gold); }
+
+  .cons li { color: #8c8175; }
+  .cons li::before { content: "\2013"; color: #c3b6a6; }
+
+  .card-actions {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .btn {
+    display: block;
+    text-align: center;
+    font-weight: 400;
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    padding: 16px;
+    border-radius: 2px;
+    transition: opacity 0.2s;
+  }
+
+  .btn:hover { opacity: 0.8; }
+
+  .btn-dark { color: var(--cream-light); background: var(--ink); }
+  .btn-bronze { color: #f7f2ea; background: var(--bronze); }
+
+  .btn-outline {
+    color: var(--bronze);
+    background: transparent;
+    border: 1px solid var(--bronze);
+  }
+
+  /* ---------- FOOTER ---------- */
+  .foot {
+    text-align: center;
+    margin-top: 80px;
+    padding-top: 44px;
+    border-top: 1px solid #e0d5c6;
+  }
+
+  .foot .tagline {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 24px;
+    color: var(--bronze);
+    margin-bottom: 10px;
+  }
+
+  .foot .legal {
+    font-weight: 300;
+    font-size: 13px;
+    letter-spacing: 0.14em;
+    color: #a99e90;
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 900px) {
+    .page { padding: 64px 24px 72px; }
+    .intro h1 { font-size: 44px; }
+    .intro { margin-bottom: 56px; }
+    .cards { grid-template-columns: 1fr; }
+  }
+
+  @media (max-width: 480px) {
+    .page { padding: 56px 18px 64px; }
+    .intro h1 { font-size: 36px; }
+    .intro > p { font-size: 16px; }
+    .cards { grid-template-columns: minmax(0, 1fr); }
+    .card-body { padding: 30px 24px 28px; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="wrap">
+
+    <!-- HEADER -->
+    <header class="intro">
+      <img class="intro-logo" src="assets/logo-mark.png" alt="Luxe Regenerative Aesthetics">
+      <p class="intro-eyebrow">COMING SOON PAGE</p>
+      <h1>Three directions to choose from</h1>
+      <p>Each direction uses the same brand, logo, copy, and full treatment menu &mdash; they differ only in mood and styling. Preview any as a live webpage, then tell me which to take to final.</p>
+    </header>
+
+    <!-- CARDS -->
+    <div class="cards">
+
+      <!-- CARD 1A -->
+      <article class="card">
+        <a class="card-thumb" href="option-1a-light.dc.html" style="background-image:url('assets/thumb-1a.png');" aria-label="Preview option 1A"></a>
+        <div class="card-body">
+          <div class="card-tag">
+            <span class="badge badge-1a">1A</span>
+            <span class="mood">LIGHT &amp; AIRY</span>
+          </div>
+          <h2>Editorial &amp; timeless</h2>
+          <p class="card-blurb">Soft cream and taupe with generous whitespace &mdash; a calm, magazine-like feel that lets the logo and copy breathe.</p>
+          <p class="list-label pro">STRENGTHS</p>
+          <ul class="pros">
+            <li>Timeless, clean, and instantly reads as high-end</li>
+            <li>Whitespace keeps the focus on your brand</li>
+            <li>Approachable and easy to read on any device</li>
+          </ul>
+          <p class="list-label con">CONSIDER</p>
+          <ul class="cons">
+            <li>Lower drama &mdash; quieter first impression</li>
+            <li>Leans on strong photography for warmth</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-dark" href="option-1a-light.dc.html">VIEW THIS DIRECTION &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 1B -->
+      <article class="card">
+        <a class="card-thumb" href="option-1b-dark.dc.html" style="background-image:url('assets/thumb-1b.png');" aria-label="Preview option 1B"></a>
+        <div class="card-body">
+          <div class="card-tag">
+            <span class="badge badge-1b">1B</span>
+            <span class="mood">DARK &amp; DRAMATIC</span>
+          </div>
+          <h2>Cinematic &amp; bold</h2>
+          <p class="card-blurb">Espresso tones, glowing type, and a full-bleed photo hero. Moody, exclusive, and impossible to scroll past.</p>
+          <p class="list-label pro">STRENGTHS</p>
+          <ul class="pros">
+            <li>High impact &mdash; stops the scroll instantly</li>
+            <li>Photo-forward; showcases results and space</li>
+            <li>Feels premium, modern, and exclusive</li>
+          </ul>
+          <p class="list-label con">CONSIDER</p>
+          <ul class="cons">
+            <li>Relies on high-quality imagery to shine</li>
+            <li>Reads less &ldquo;clean/clinical&rdquo; than the light look</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-dark" href="option-1b-dark.dc.html">VIEW THIS DIRECTION &rarr;</a>
+          </div>
+        </div>
+      </article>
+
+      <!-- CARD 1C -->
+      <article class="card suggested">
+        <span class="card-flag">SUGGESTED</span>
+        <a class="card-thumb" href="option-1c-warm.dc.html" style="background-image:url('assets/thumb-1c.png');" aria-label="Preview option 1C"></a>
+        <div class="card-body">
+          <div class="card-tag">
+            <span class="badge badge-1c">1C</span>
+            <span class="mood">WARM MIX</span>
+          </div>
+          <h2>Balanced &amp; elevated</h2>
+          <p class="card-blurb">An airy cream hero flows into a dramatic dark menu &mdash; welcoming and striking in one journey. The best of both worlds.</p>
+          <p class="list-label pro">STRENGTHS</p>
+          <ul class="pros">
+            <li>Welcoming up top, striking in the middle</li>
+            <li>Section contrast creates rhythm and interest</li>
+            <li>Shows off both the logo and your photography</li>
+          </ul>
+          <p class="list-label con">CONSIDER</p>
+          <ul class="cons">
+            <li>More moving parts to keep consistent</li>
+            <li>A little longer to scan top to bottom</li>
+          </ul>
+          <div class="card-actions">
+            <a class="btn btn-bronze" href="option-1c-warm.dc.html">VIEW THIS DIRECTION &rarr;</a>
+            <a class="btn btn-outline" href="index.html">SEE THE PRODUCTION BUILD&nbsp;&rarr;</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+
+    <!-- FOOTER NOTE -->
+    <footer class="foot">
+      <p class="tagline">Regenerate. Refresh. Reveal you.</p>
+      <p class="legal">LUXE REGENERATIVE AESTHETICS &middot; regen.luxe</p>
+    </footer>
+
+  </div>
+</div>
+</body>
+</html>
