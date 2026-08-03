@@ -1,0 +1,558 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luxe Regenerative Aesthetics — Coming Soon to Bellingham, WA</title>
+<meta name="description" content="Regenerative aesthetics is coming to Bellingham. Facial balancing, PRF bio-filler, lip filler, under-eye rejuvenation, and microneedling — beauty, restored from within.">
+<meta property="og:title" content="Luxe Regenerative Aesthetics — Coming Soon">
+<meta property="og:description" content="Regenerative aesthetics is coming to Bellingham. Beauty, restored from within — we can't wait to welcome you.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://regen.luxe/">
+<meta property="og:image" content="https://regen.luxe/assets/logo-elevated.png">
+<meta name="theme-color" content="#f2ece7">
+<link rel="icon" type="image/png" href="assets/logo-mark.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "Luxe Regenerative Aesthetics",
+  "description": "Regenerative aesthetics studio in Bellingham, WA — facial balancing, PRF bio-filler, lip filler, under-eye rejuvenation, and microneedling.",
+  "url": "https://regen.luxe/",
+  "telephone": "+13607347055",
+  "email": "connect@bhamrd.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Bellingham",
+    "addressRegion": "WA",
+    "addressCountry": "US"
+  },
+  "sameAs": ["https://instagram.com/luxe_regenerative_aesthetics"]
+}
+</script>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  :root {
+    --cream: #f2ece7;
+    --cream-light: #f4efe8;
+    --sand: #ede6db;
+    --ink: #2b221c;
+    --ink-soft: #5c534b;
+    --ink-muted: #6a6058;
+    --bronze: #9a8168;
+    --bronze-light: #a58a72;
+    --gold: #b2946a;
+    --gold-bright: #c6a878;
+    --dark: #1c1712;
+    --dark-line: #3a3026;
+    --dark-text: #9a8f80;
+    --serif: 'Cormorant Garamond', serif;
+    --sans: 'Jost', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+
+  body {
+    background: var(--cream);
+    font-family: var(--sans);
+    color: var(--ink);
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  a { color: inherit; text-decoration: none; transition: opacity 0.2s; }
+  a:hover { opacity: 0.65; }
+  img { max-width: 100%; }
+
+  .eyebrow {
+    font-weight: 400;
+    font-size: 13px;
+    letter-spacing: 0.4em;
+    text-indent: 0.4em;
+    color: var(--gold);
+  }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    min-height: 820px;
+    background: var(--cream);
+  }
+
+  .hero-copy {
+    padding: 88px 72px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+  }
+
+  .hero-copy .eyebrow {
+    font-weight: 300;
+    font-size: 14px;
+    letter-spacing: 0.56em;
+    text-indent: 0.56em;
+    color: var(--bronze-light);
+    margin-bottom: 30px;
+  }
+
+  .hero-logo {
+    display: block;
+    width: 400px;
+    max-width: 82%;
+    margin: 0 auto 34px;
+  }
+
+  .hero-tagline {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 400;
+    font-size: 34px;
+    line-height: 1.3;
+    color: var(--bronze);
+    margin-bottom: 24px;
+  }
+
+  .hero-intro {
+    font-weight: 300;
+    font-size: 18px;
+    line-height: 1.85;
+    color: var(--ink-muted);
+    max-width: 440px;
+  }
+
+  .hero-photo {
+    background: url('assets/photo-prf.jpg') center / cover;
+  }
+
+  /* ---------- PHILOSOPHY ---------- */
+  .philosophy {
+    background: var(--sand);
+    padding: 100px 96px;
+    text-align: center;
+  }
+
+  .philosophy .eyebrow { margin-bottom: 28px; }
+
+  .philosophy-statement {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 46px;
+    line-height: 1.35;
+    color: var(--ink);
+    max-width: 900px;
+    margin: 0 auto;
+  }
+
+  .philosophy-statement em {
+    font-style: italic;
+    color: var(--bronze);
+  }
+
+  /* ---------- MENU ---------- */
+  .menu {
+    background: var(--dark);
+    padding: 104px 96px;
+  }
+
+  .menu-header {
+    text-align: center;
+    margin-bottom: 72px;
+  }
+
+  .menu-header .eyebrow {
+    color: var(--gold-bright);
+    margin-bottom: 22px;
+  }
+
+  .menu-header h2 {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 62px;
+    color: var(--cream-light);
+  }
+
+  .menu-list {
+    max-width: 820px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+  }
+
+  .menu-item {
+    border-bottom: 1px solid var(--dark-line);
+    padding-bottom: 30px;
+  }
+
+  .menu-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+  }
+
+  .menu-item-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 24px;
+  }
+
+  .menu-item h3 {
+    font-family: var(--serif);
+    font-weight: 500;
+    font-size: 30px;
+    color: var(--cream-light);
+  }
+
+  .menu-item .price {
+    font-weight: 300;
+    font-size: 19px;
+    color: var(--gold-bright);
+    white-space: nowrap;
+  }
+
+  .menu-item p {
+    font-weight: 300;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--dark-text);
+    margin-top: 8px;
+  }
+
+  sub.chem {
+    font-size: 0.7em;
+    vertical-align: baseline;
+  }
+
+  /* ---------- MODEL DAY ---------- */
+  .model-day {
+    background: var(--cream-light);
+    padding: 100px 96px;
+  }
+
+  .model-day-card {
+    max-width: 820px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border: 1px solid #cdbfab;
+    overflow: hidden;
+  }
+
+  .model-day-photo {
+    background: url('assets/photo-lips.jpg') center / cover;
+    min-height: 100%;
+  }
+
+  .model-day-copy {
+    padding: 56px 48px;
+  }
+
+  .model-day-copy .eyebrow {
+    font-size: 12px;
+    margin-bottom: 20px;
+  }
+
+  .model-day-copy h2 {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 52px;
+    line-height: 1;
+    color: var(--ink);
+    margin-bottom: 18px;
+  }
+
+  .model-day-copy > p {
+    font-weight: 300;
+    font-size: 15px;
+    line-height: 1.75;
+    color: var(--ink-soft);
+    margin-bottom: 30px;
+  }
+
+  .model-day-prices {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 34px;
+  }
+
+  .model-day-prices div {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    font-weight: 300;
+    font-size: 15px;
+    color: var(--ink);
+  }
+
+  .model-day-prices span:last-child {
+    color: var(--bronze);
+    white-space: nowrap;
+  }
+
+  .btn-reserve {
+    display: inline-block;
+    font-weight: 400;
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    color: var(--cream-light);
+    background: var(--ink);
+    padding: 16px 36px;
+  }
+
+  /* ---------- FOOTER ---------- */
+  .footer {
+    background: var(--bronze);
+    padding: 96px 96px 72px;
+    color: #f7f2ea;
+  }
+
+  .footer-header {
+    text-align: center;
+    margin-bottom: 66px;
+  }
+
+  .footer-header h2 {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 52px;
+    letter-spacing: 0.16em;
+    text-indent: 0.16em;
+    color: #fff;
+    margin-bottom: 12px;
+  }
+
+  .footer-header p {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 24px;
+    color: #f0e6d8;
+  }
+
+  .footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 48px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  .footer-grid h3 {
+    font-family: var(--sans);
+    font-weight: 400;
+    font-size: 12px;
+    letter-spacing: 0.32em;
+    color: #f0e6d8;
+    margin-bottom: 16px;
+  }
+
+  .footer-grid a,
+  .footer-grid address {
+    display: block;
+    font-style: normal;
+    font-weight: 300;
+    font-size: 17px;
+    line-height: 1.6;
+    color: #fff;
+    overflow-wrap: break-word;
+  }
+
+  .footer-grid a + a { margin-top: 6px; }
+
+  .footer-rule {
+    width: 100%;
+    height: 1px;
+    background: #b09a80;
+    border: none;
+    margin: 66px 0 32px;
+  }
+
+  .footer-legal {
+    text-align: center;
+    font-weight: 300;
+    font-size: 12px;
+    letter-spacing: 0.28em;
+    color: #e4d7c5;
+  }
+
+  /* ---------- RESPONSIVE ---------- */
+  @media (max-width: 960px) {
+    .hero {
+      grid-template-columns: 1fr;
+      min-height: 0;
+    }
+    .hero-copy { padding: 80px 32px 64px; }
+    .hero-photo { min-height: 420px; }
+
+    .philosophy, .menu, .model-day { padding: 80px 32px; }
+    .footer { padding: 80px 32px 56px; }
+
+    .philosophy-statement { font-size: 34px; }
+    .menu-header h2 { font-size: 46px; }
+    .menu-header { margin-bottom: 56px; }
+
+    .model-day-card { grid-template-columns: 1fr; }
+    .model-day-photo { min-height: 300px; }
+    .model-day-copy { padding: 44px 32px; }
+
+    .footer-grid {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+  }
+
+  @media (max-width: 560px) {
+    .hero-copy .eyebrow { font-size: 12px; }
+    .hero-tagline { font-size: 28px; }
+    .hero-intro { font-size: 16px; }
+    .hero-photo { min-height: 320px; }
+
+    .philosophy, .menu, .model-day { padding: 64px 22px; }
+    .footer { padding: 64px 22px 48px; }
+
+    .philosophy-statement { font-size: 27px; }
+    .menu-header h2 { font-size: 38px; }
+    .menu-item h3 { font-size: 24px; }
+    .menu-item .price { font-size: 17px; }
+
+    .menu-item-row {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+
+    .model-day-copy h2 { font-size: 42px; }
+    .footer-header h2 { font-size: 36px; }
+    .footer-header p { font-size: 20px; }
+
+    .btn-reserve {
+      display: block;
+      text-align: center;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">COMING SOON</p>
+      <img class="hero-logo" src="assets/logo-mark.png" alt="Luxe Regenerative Aesthetics">
+      <p class="hero-tagline">Naturally elevated.</p>
+      <p class="hero-intro">Regenerative aesthetics is coming to Bellingham. Beauty, restored from within &mdash; we can&rsquo;t wait to welcome you.</p>
+    </div>
+    <div class="hero-photo" role="img" aria-label="PRF regenerative treatment"></div>
+  </header>
+
+  <main>
+    <!-- PHILOSOPHY -->
+    <section class="philosophy">
+      <p class="eyebrow">THE ART OF REGENERATION</p>
+      <p class="philosophy-statement">At Luxe, beauty begins with biology &mdash; treatments that work with your body&rsquo;s own healing to restore, refresh, and reveal the most natural version of you. No frozen faces. Just <em>you</em>, elevated.</p>
+    </section>
+
+    <!-- MENU -->
+    <section class="menu" aria-labelledby="menu-title">
+      <div class="menu-header">
+        <p class="eyebrow">THE MENU</p>
+        <h2 id="menu-title">Treatments &amp; investment</h2>
+      </div>
+      <div class="menu-list">
+        <div class="menu-item">
+          <div class="menu-item-row">
+            <h3>Facial Balancing</h3>
+            <span class="price">$12 / unit</span>
+          </div>
+          <p>Daxxify or Xeomin, placed to soften lines and restore natural symmetry.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-row">
+            <h3>PRF Bio-Filler</h3>
+            <span class="price">$800</span>
+          </div>
+          <p>Volume and glow drawn entirely from your own plasma &mdash; pure, natural restoration.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-row">
+            <h3>Hyaluronic Acid Lip Filler</h3>
+            <span class="price">$1,000 / mL</span>
+          </div>
+          <p>Hydrated, beautifully balanced lips &mdash; soft and entirely your own.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-row">
+            <h3>Under-Eye Rejuvenation</h3>
+            <span class="price">$1,000 / mL</span>
+          </div>
+          <p>Brighten and smooth tired, hollow under-eyes for a rested, luminous look.</p>
+        </div>
+        <div class="menu-item">
+          <div class="menu-item-row">
+            <h3>Microneedling with PRF &amp; CO<sub class="chem">2</sub> Laser Peel</h3>
+            <span class="price">$1,150</span>
+          </div>
+          <p>Collagen renewal and resurfacing for firmer, radiant skin.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MODEL DAY -->
+    <section class="model-day" aria-labelledby="model-day-title">
+      <div class="model-day-card">
+        <div class="model-day-photo" role="img" aria-label="Lip treatment"></div>
+        <div class="model-day-copy">
+          <p class="eyebrow">FOUNDING OFFER</p>
+          <h2 id="model-day-title">Model Day</h2>
+          <p>Reduced pricing on select treatments to celebrate our opening. Limited spots.</p>
+          <div class="model-day-prices">
+            <div><span>Facial Balancing</span><span>$8/unit</span></div>
+            <div><span>PRF Bio-Filler</span><span>$500</span></div>
+            <div><span>HA Lip Filler</span><span>$500/mL</span></div>
+            <div><span>Microneedling w/ PRF &amp; CO<sub class="chem">2</sub></span><span>$700</span></div>
+            <div><span>Under-Eye Rejuvenation</span><span>$500/mL</span></div>
+          </div>
+          <a class="btn-reserve" href="tel:+13607347055">RESERVE &mdash; ASK FOR JESS</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT / FOOTER -->
+  <footer class="footer">
+    <div class="footer-header">
+      <h2>STAY CONNECTED</h2>
+      <p>Regenerate. Refresh. Reveal you.</p>
+    </div>
+    <div class="footer-grid">
+      <div>
+        <h3>FOLLOW</h3>
+        <a href="https://instagram.com/luxe_regenerative_aesthetics" target="_blank" rel="noopener">@luxe_regenerative_aesthetics</a>
+      </div>
+      <div>
+        <h3>CONTACT</h3>
+        <a href="tel:+13607347055">(360) 734-7055</a>
+        <a href="mailto:connect@bhamrd.com">connect@bhamrd.com</a>
+      </div>
+      <div>
+        <h3>VISIT</h3>
+        <address>Located within Roots Dental<br>Bellingham, WA</address>
+      </div>
+    </div>
+    <hr class="footer-rule">
+    <p class="footer-legal">LUXE REGENERATIVE AESTHETICS &middot; regen.luxe &middot; &copy; 2026</p>
+  </footer>
+
+</body>
+</html>
